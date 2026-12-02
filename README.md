@@ -1,4 +1,4 @@
-# CapstoneProject-app
+# travel-destination-recommender
 
 # Capstone Project: Classification and Recommendation of World Tourism Cities
 
